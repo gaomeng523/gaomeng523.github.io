@@ -35,7 +35,7 @@ a,button { transition:color .2s }
 .header { position:sticky; top:0; z-index:5; height:var(--bar); border-bottom:1px solid var(--line); background:var(--paper) }
 .bar,.tools,nav,.brand,.heading,.hero-foot,footer,.connect,.term-bar { display:flex; align-items:center }
 .bar { height:100%; padding-inline:var(--pad); gap:clamp(2rem,4vw,5rem) }
-.brand { font-size:1.45rem; font-weight:800; letter-spacing:-.05em; gap:.6rem; margin-right:auto }
+.brand { font-size:1.32rem; font-weight:800; letter-spacing:-.05em; gap:.6rem; margin-right:auto }
 nav { gap:clamp(1.85rem, 3.7vw, 4.6rem) }
 nav a { font-weight:600; position:relative; padding-block:.65rem }
 nav a::after { content:""; position:absolute; inset:auto 50% 3px; height:2px; background:var(--red); transition:inset .2s }
@@ -53,13 +53,13 @@ nav a[aria-current]::after,nav a:hover::after { inset-inline:0 }
 [data-theme=dark] .paper { filter:invert(); opacity:.07 }
 .intro { display:grid; grid-template-columns:55% 45%; align-items:center }
 .identity { position:relative; z-index:1 }
-.hello { font-size:clamp(1rem,1.45vw,1.55rem); color:var(--ink); display:flex; gap:.85rem; align-items:center }
+.hello { font-size:clamp(1rem,1.2vw,1.2rem); color:var(--ink); display:flex; gap:.85rem; align-items:center }
 .hello::before { content:""; background:var(--red); width:2.1rem; height:2px }
-h1 { font-weight:900; font-size:min(7.4vw,8.4rem); line-height:1.24; letter-spacing:-.028em; margin:.22em 0 .34em -.04em; white-space:nowrap }
+h1 { font-weight:800; font-size:clamp(3.15rem,5.85vw,6rem); line-height:1.14; letter-spacing:-.055em; margin:.24em 0 .35em -.035em; white-space:nowrap }
 h1::after { content:""; display:inline-block; width:.17em; height:.17em; border-radius:50%; margin-left:.08em; background:var(--red) }
-.role { font-size:clamp(1.08rem,1.75vw,2rem); font-weight:500; display:flex; align-items:center; gap:1em }
+.role { font-size:clamp(1.05rem,1.42vw,1.4rem); font-weight:500; display:flex; align-items:center; gap:1em }
 .role span { color:var(--red) }
-.motto { font-size:clamp(1rem,1.4vw,1.5rem); color:var(--muted); margin-top:.6em; letter-spacing:.015em }
+.motto { font-size:clamp(1rem,1.2vw,1.18rem); color:var(--muted); margin-top:.6em; letter-spacing:.015em }
 .plot { width:100%; position:relative; aspect-ratio:1; cursor:crosshair; touch-action:pan-y; transform:translateY(-1%); border-radius:50% }
 .plot img { width:100%; height:100%; position:absolute; inset:0; pointer-events:none }
 .axes { opacity:.77 }
@@ -84,25 +84,25 @@ h1::after { content:""; display:inline-block; width:.17em; height:.17em; border-
 /* Section grid */
 main > section:not(.hero),footer,.heading + .gallery,.skills dl > div,details { border-top:1px solid var(--line) }
 .heading,footer { justify-content:space-between; padding-inline:var(--pad) }
-.heading { padding-block:clamp(2.8rem,3.85vw,5rem); align-items:baseline }
-h2 { font-size:clamp(2.25rem,3.75vw,4.6rem); font-weight:800; letter-spacing:-.045em; line-height:1.24 }
+.heading { padding-block:clamp(2.5rem,3.35vw,4rem); align-items:baseline }
+h2 { font-size:clamp(1.95rem,2.8vw,3rem); font-weight:750; letter-spacing:-.025em; line-height:1.24 }
 .gallery { display:grid; grid-template-columns:repeat(3,1fr) }
 .work { padding:1.6rem min(3.3vw,4.5rem) 3.2rem; position:relative }
 .work + .work { border-left:1px solid var(--line) }
 .work img { display:block; width:100%; max-width:430px; height:auto; margin:auto; transition:transform .5s cubic-bezier(.2,.74,.4,1) }
 [data-theme=dark] .work img { filter:invert(100%) hue-rotate(180deg) brightness(1.4) }
-.work h3,.bio h3 { font-weight:740; font-size:clamp(1.4rem,2.15vw,2.5rem); line-height:1.4; letter-spacing:-.025em }
+.work h3,.bio h3 { font-weight:740; font-size:clamp(1.3rem,1.78vw,1.85rem); line-height:1.4; letter-spacing:-.025em }
 .work h3 { margin:1.6rem 0 .52rem; padding-right:1.7em; position:relative }
 .work h3::after,summary::after { position:absolute; content:""; width:22px; height:22px; top:50%; right:0; transform:translateY(-50%); background:linear-gradient(currentColor,currentColor) center / 2px 100% no-repeat,linear-gradient(currentColor,currentColor) center / 100% 2px no-repeat; transition:transform .3s }
-.work p { color:var(--muted); font-size:clamp(1rem,1.2vw,1.35rem) }
+.work p { color:var(--muted); font-size:clamp(1rem,1.1vw,1.1rem) }
 .about,.skills dl > div,summary { display:grid; grid-template-columns:var(--col) 1fr; padding-inline:var(--pad) }
 .about { padding-block:clamp(4rem,5.1vw,6.875rem) }
 .about .heading { display:block; padding:0 }
 .about .mono { display:block; margin-top:1.2rem }
-.bio p { font-size:clamp(1.1rem,1.45vw,1.65rem); margin-top:.8em; line-height:1.8 }
-.skills dl > div,summary { min-height:clamp(5.5rem,7.3vw,8.5rem); align-items:center; padding-block:1.5rem }
-dt,summary span { font-weight:600; font-size:clamp(1.15rem,1.55vw,1.85rem) }
-dd,summary strong { font-size:clamp(1.2rem,1.65vw,2rem); font-weight:500 }
+.bio p { font-size:clamp(1rem,1.24vw,1.2rem); margin-top:.8em; line-height:1.8 }
+.skills dl > div,summary { min-height:clamp(5rem,6.5vw,7rem); align-items:center; padding-block:1.5rem }
+dt,summary span { font-weight:600; font-size:clamp(1rem,1.25vw,1.25rem) }
+dd,summary strong { font-size:clamp(1.08rem,1.37vw,1.375rem); font-weight:500 }
 summary { list-style:none; position:relative; padding-right:calc(var(--pad) + 2rem) }
 summary::-webkit-details-marker { display:none }
 summary strong { font-weight:650 }
@@ -113,11 +113,12 @@ details[open] strong { color:var(--highlight) }
 .note p+p { margin-top:.9rem }
 #contact { padding:0 var(--pad) clamp(3.5rem,5vw,6rem) }
 #contact .heading { padding-inline:0; padding-bottom:2.1rem }
-.email { display:inline-block; font-size:min(5.8vw,6.5rem); line-height:1.2; font-weight:700; letter-spacing:-.04em }
-.connect { margin-top:2rem; gap:1.1rem; font-size:1.2rem; flex-wrap:wrap }
+.email { display:inline-block; font-size:min(4vw,4.25rem); line-height:1.2; font-weight:700; letter-spacing:-.04em }
+.connect { margin-top:2rem; gap:1.1rem; font-size:1.06rem; flex-wrap:wrap }
 .connect a::after { content:"/"; color:var(--red); margin-left:1.15rem }
 #status { font-size:1rem; color:var(--muted) }
 footer { min-height:5.7rem }
+footer .mono { text-transform:none }
 @media (hover:hover) {
   .work:hover img { transform:scale(1.05) rotate(-4deg) }
   .work:hover h3::after { transform:translateY(-50%) rotate(90deg) }
@@ -152,7 +153,7 @@ body:has(dialog[open]) { overflow:hidden }
   nav { gap:1.4rem }
   .tools::before { left:-1rem }
   .work { padding:1.3rem 2.6vw 2.2rem }
-  .work p { font-size:.94rem }
+  .work p { font-size:1rem }
   .work h3 { font-size:1.3rem }
   .work h3::after { width:17px; height:17px }
 }
@@ -172,36 +173,36 @@ body:has(dialog[open]) { overflow:hidden }
   .paper { background-size:620px auto }
   .intro { display:flex; flex-direction:column; gap:1.1rem; align-items:center }
   .identity { width:min(100%,34rem) }
-  h1 { font-size:min(14.05vw,5.4rem); margin:.27em 0 .38em -.04em }
+  h1 { font-size:min(11.8vw,4.2rem); margin:.27em 0 .38em -.04em }
   .hello { font-size:1rem }
   .hello::before { width:1.85rem }
-  .role { font-size:clamp(1rem,4.35vw,1.4rem); gap:.85em }
+  .role { font-size:clamp(1rem,4vw,1.17rem); gap:.85em }
   .motto { font-size:1rem; margin-top:.4em }
   .plot { width:min(100%,45svh,28rem) }
   .scroll { position:static; padding:.6rem 0; transform:none }
   .scroll::after { display:none }
   .hero-foot { bottom:1.7rem; font-size:.8rem }
   .heading,.about .heading { display:flex; padding:2.5rem var(--pad) 2.1rem; align-items:baseline }
-  h2 { font-size:clamp(1.9rem,7vw,2.45rem) }
+  h2 { font-size:clamp(1.625rem,6.25vw,2rem) }
   .heading .mono { font-size:.78rem }
   .gallery { grid-template-columns:1fr }
   .work { padding:1.6rem var(--pad) 2.45rem }
   .work + .work { border-left:0; border-top:1px solid var(--line) }
   .work img { width:100%; max-width:370px }
-  .work h3 { font-size:1.68rem }
+  .work h3 { font-size:1.4rem }
   .work p { font-size:1rem }
   .work h3::after { width:21px; height:21px }
   .about { display:block; padding:0 0 3.4rem }
   .about .mono { margin:0 }
   .bio { padding-inline:var(--pad) }
-  .bio p { font-size:1.05rem }
+  .bio p { font-size:1rem }
   .skills dl > div,summary { grid-template-columns:1fr; gap:.52rem }
   dt,summary span { color:var(--muted); font-size:1rem }
   dd { font-size:1.06rem }
-  summary strong { font-size:clamp(1.1rem,5vw,1.4rem) }
+  summary strong { font-size:clamp(1.1rem,4.6vw,1.25rem) }
   summary::after { top:62%; width:19px; height:19px }
   .note { margin-inline:var(--pad); font-size:1.05rem }
-  .email { font-size:8vw }
+  .email { font-size:min(6.7vw,2.4rem) }
   .connect { font-size:1.05rem; gap:.8rem }
   footer .mono { font-size:.8rem }
 }

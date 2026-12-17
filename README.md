@@ -1,4 +1,4 @@
-# 笛卡尔的心跳
+# Yevora
 
 个人网站使用 HTML、CSS、JavaScript 和本地 SVG 图形。直接打开 `index.html` 即可预览。部署时把本目录作为静态站点根目录，无需构建或安装依赖。
 
